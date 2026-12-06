@@ -1938,6 +1938,8 @@ body{
 
 .nationwide-guide-link { text-decoration: underline; text-underline-offset: .18em; }
 </style>
+<link rel="stylesheet" href="/assets/dispatch.css"/>
+<script src="/assets/dispatch.js" defer></script>
 </head>
 <body>
 <main class="wrap">
@@ -2168,33 +2170,71 @@ body{
 </div>
 <div class="result reveal" style="animation-delay:.36s"><div><div class="eyebrow">RESULT</div><h3>작업 후<br/>정상 배수를<br/>확인했습니다.</h3></div><div><div class="checks"><div class="check">배수 흐름 정상 확인</div><div class="check">머리카락 뭉치 제거</div><div class="check">추가 막힘 예방 안내</div></div><a class="case-link" href="https://blog.naver.com/openpipe/224335771524/" rel="noopener" target="_blank">이번 시공사례 자세히 보기 →</a></div></div>
 </div>
-</section><section aria-label="싹뚫배관 서비스 소개" class="service" id="service">
-<div class="service-inner">
-  <div class="service-head reveal">
-    <div>
-      <div class="service-kicker">OUR SERVICE</div>
-      <h2>전국 출장 서비스</h2>
-    </div>
-    <div>
-      <p class="service-title">현장에서 가장 많이<br/>해결하는 문제</p>
-      <p class="service-desc">전국에서 하수구·변기·싱크대·배관 막힘을 상담합니다. 시·군·구와 증상을 알려주시면 방문 가능 여부와 일정을 안내합니다.</p>
-    </div>
+</section><section class="dispatch" id="service" aria-labelledby="dispatch-title">
+<div class="dispatch-inner">
+  <div class="dispatch-cover">
+    <header class="dispatch-intro">
+      <span class="dispatch-hours">24시간 출장 상담</span>
+      <h2 id="dispatch-title">전국 출장 서비스</h2>
+      <p>하수구·변기·싱크대·배관이 막혔을 때 전화 주세요. 계신 시·군·구와 증상을 알려주시면 방문 가능 여부와 일정을 안내합니다.</p>
+      <a class="dispatch-phone" href="tel:01020622814" aria-label="싹뚫배관 010-2062-2814로 전화하기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 3 3 4-2 3c1.7 3.1 3.8 5.2 7 7l3-2 4 3-1 3C11 23 1 13 3 5z" stroke-linejoin="round"/></svg>010-2062-2814</a>
+    </header>
+    <figure class="dispatch-map">
+      <svg viewBox="0 0 400 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="dispatch-map-title">
+<title id="dispatch-map-title">대한민국 지도 위에서 서울, 강릉, 대구, 부산, 광주, 전주, 대전을 잇는 출장 차량 이동 예시</title>
+<defs>
+  <pattern id="dispatch-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#bdd4cc" stroke-width=".8"/></pattern>
+  <pattern id="dispatch-land-grain" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#faf7e7"/><circle cx="2" cy="2" r=".65" fill="#c6c9ad"/></pattern>
+</defs>
+<rect x="-300" width="1000" height="392" fill="url(#dispatch-grid)"/>
+<!-- Coastlines: Natural Earth, 1:50m, public domain. -->
+<g fill="url(#dispatch-land-grain)" stroke="#859e8e" stroke-width="1.1" stroke-linejoin="round"><path d="M103.4,81.7 105,80.5 105.1,78.7 105.1,72.9 109.6,68.9 116.1,60.6 119.3,56.1 122.9,51.9 127.1,49 131.2,47.7 137.7,47.1 150.1,47.7 152.5,47.2 161.2,46.7 163.2,47.5 169.5,48 176.4,47.4 179.9,46.2 183.2,44.1 186,40.4 188.9,33.5 192.1,28 193.9,27 206.6,56.1 218.7,74.8 229.1,88.5 243.8,114.7 248.1,128.7 248.6,137.3 251,149.3 248.9,156.1 249.5,166.9 248.6,172.4 246.8,176.5 246.7,184.4 247.3,188.6 247.4,194.1 248.5,196.3 250.2,197.1 252.9,195.1 256.2,194.2 255.6,200.9 251.6,217.8 248.2,230.1 243.5,240.9 237.5,250.7 230.4,254.5 225.4,255.9 215.8,256.4 207.8,254.7 201,255.9 198.2,258 196.2,261.5 197.7,266.9 197.5,270.9 194.6,270.6 188.8,268.3 182.3,268 179.3,266.8 176.3,261.1 173.2,261.3 167.8,264.7 159.6,265.4 156.7,267.3 155.6,269.7 156.8,272.7 161,276.6 159.6,280.6 155.3,282.6 151.8,277.7 149.6,272.9 147.2,272.6 143.4,274 142.7,279.2 144.4,282.7 147.3,286.9 143.3,291.6 142.2,295 139.3,297.4 131.4,292 132.5,288.2 135.9,284.5 136.4,280.7 135.2,278.4 124,288.1 117.1,299 113.4,298.2 111.8,295.4 109.6,294.2 102.2,301.3 100.8,306.9 98,307.1 96.8,304.7 96.7,299.7 95.5,295.4 87.7,289.2 84.2,283.7 86.1,280.7 92.5,282.4 97.7,282.1 96.7,279.6 95,278.3 98.4,276.9 101.3,273.9 98.9,273.1 95.3,274.8 92.3,274 91.1,266.9 87.4,259.6 85.5,252.5 89.1,248.4 91,242.1 94.3,232.9 96,229.9 100.7,227.8 102.3,225.4 99.8,224.2 95.7,223.1 95.8,220.4 98.6,219 101.7,216.1 107.7,212.5 109.6,205.8 107.8,204.1 104.1,202.5 104.9,199.2 106.5,196.6 105.9,195 101.4,190.7 98.5,186.7 99.4,182.2 98.7,175.3 99.1,169.6 98.9,166.5 96.7,159.4 95.8,152.4 92.9,153.4 90.6,155.2 82.4,152.7 79.8,152.5 78.7,147.3 81.7,140.9 88.7,135.2 92.7,134.5 95.7,132 100.4,131.2 106.1,135.1 111.2,135.9 114,142.5 115.7,143.9 116.1,141.5 120.2,138.6 121.2,136.4 120.3,135.3 115.6,134.1 111.3,125.8 110.8,122.2 109.2,119.9 111.5,113.3 106.6,105.8 104.2,103.4 104.6,96.7 102,92.4 100.6,90 99.7,85.9 100.4,84.1 102.7,83.4Z"/>
+<path d="M212.9,275.6 208,279.6 201.4,274.2 199.8,271.3 204.9,266.9 209.1,261.9 211.9,261.6Z"/>
+<path d="M177.8,275.1 177.2,281.5 173.6,281.8 171.4,277.7 169,279.7 167.8,279.7 166,274.6 165.7,270.7 170,267.6 172.6,269.5 176.4,270.4Z"/>
+<path d="M82.6,303.4 79.2,304.4 77.4,302.2 76,301.6 76.8,298.6 82.2,292.9 83.3,290.9 88.3,292.1 90.2,295.1 87.8,299.8Z"/>
+<path d="M97.5,84.6 97.2,93.2 94.4,92.8 92.4,92 91.6,90.3 89.6,82.3 91.8,79 96.1,81.6Z"/>
+<path d="M109.6,305.1 110.4,308.2 106.2,307.6 104,304.7 104.3,302.1 106.8,301.8Z"/>
+<path d="M163.9,287.5 163.4,289.5 160.7,286.5 163.3,283.2Z"/>
+<path d="M92.1,165.5 91.4,169.7 88,166.9 87,157.7 90.5,160.4Z"/>
+<path d="M79.3,280 78.7,281.5 76.4,281.1 74.1,276.6 73.1,273.1 70.8,271.1 74.5,268 79.2,273.6Z"/>
+<path d="M326,101.4 323.7,103.3 320.9,101.4 320.5,99.4 322,97.6 325.4,96.5 327,98.1Z"/>
+<path d="M87.4,378 85.1,379.4 82.9,378.5 82.3,377.9 79.7,374.1 79,372.2 80.8,368.6 88,362.6 106.6,356.8 109.9,356.5 117.3,359 118.8,363.6 117.5,367.6 115.8,370.3 107.3,374.8 100.7,377Z"/></g>
+<g fill="#54776e" font-size="12" text-anchor="middle">
+  <text x="51" y="220">서해</text><text x="302" y="162">동해</text><text x="209" y="343">남해</text>
+  <text x="129" y="373">제주</text><text x="330" y="87">울릉도</text><circle cx="366" cy="108" r="2" fill="#859e8e"/><text x="367" y="125">독도</text>
+</g>
+<g transform="translate(355 31)" fill="#36564e" text-anchor="middle" font-size="11" font-weight="700"><text y="-6">N</text><path d="M0 0L-4 14L0 11L4 14Z"/></g>
+<g transform="translate(121.3,95.7)"><path id="dispatch-route" d="M0,0 27.1,-5.4 59.9,-0.9 85.3,-4.1 98.7,-12.1 89.5,8.9 81.7,39.4 88.5,62.2 84.4,110.1 96.8,125.2 109.1,155.1 83.3,151.2 58.8,153.8 30.2,154.5 7.9,149.9 -6.6,156.4 -6.2,137.5 8.8,113.2 16.2,95.9 21.1,79.1 9.4,49.2 4.2,21.2 0,0" fill="none" stroke="#bd5b28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="#15362f" font-size="15" font-weight="750" stroke="#faf8eb" stroke-width="3" stroke-linejoin="round" paint-order="stroke"><g transform="translate(121.3 95.7)"><circle r="3.7" fill="#fff" stroke="#92421e" stroke-width="1.8"/><text x="-10" y="-4" text-anchor="end">서울</text></g><g transform="translate(220.0 83.6)"><circle r="3.7" fill="#fff" stroke="#92421e" stroke-width="1.8"/><text x="10" y="-4" text-anchor="start">강릉</text></g><g transform="translate(205.7 205.8)"><circle r="3.7" fill="#fff" stroke="#92421e" stroke-width="1.8"/><text x="11" y="-5" text-anchor="start">대구</text></g><g transform="translate(230.4 250.8)"><circle r="3.7" fill="#fff" stroke="#92421e" stroke-width="1.8"/><text x="11" y="4" text-anchor="start">부산</text></g><g transform="translate(114.7 252.1)"><circle r="3.7" fill="#fff" stroke="#92421e" stroke-width="1.8"/><text x="-10" y="5" text-anchor="end">광주</text></g><g transform="translate(130.1 208.9)"><circle r="3.7" fill="#fff" stroke="#92421e" stroke-width="1.8"/><text x="-11" y="4" text-anchor="end">전주</text></g><g transform="translate(142.4 174.8)"><circle r="3.7" fill="#fff" stroke="#92421e" stroke-width="1.8"/><text x="11" y="4" text-anchor="start">대전</text></g></g>
+<g transform="translate(121.3,95.7)">
+  <g id="dispatch-van">
+    <animateMotion begin="indefinite" dur="27s" repeatCount="indefinite"><mpath href="#dispatch-route"/></animateMotion>
+    <g transform="translate(0 -9)" stroke="#263e3a" stroke-width="1.7" stroke-linejoin="round">
+      <ellipse cy="9" rx="17" ry="3" fill="#38594c" opacity=".2" stroke="none"/>
+      <path d="M-16 4V-9Q-16-11-13-11H5L14-3L17 0V6H-16Z" fill="#fff8e6"/>
+      <path d="M4-8H6L11-3H4Z" fill="#80b6bb"/><path d="M-15 1H1V4H-15Z" fill="#e77a32" stroke="none"/>
+      <path d="M-10-6h5v3h3" fill="none" stroke="#456e62" stroke-width="2.3"/>
+      <circle cx="-9" cy="6" r="3.5" fill="#263e3a"/><circle cx="10" cy="6" r="3.5" fill="#263e3a"/>
+      <path d="M-10 6h2m17 0h2" stroke="#fff"/>
+    </g>
+  </g>
+</g>
+</svg>
+      <figcaption><span>출장 경로 예시</span><button type="button" hidden>차량 움직이기</button></figcaption>
+    </figure>
   </div>
-
-  <div class="service-list">
-    <article class="service-row reveal"><span class="service-no">01</span><h3>하수구 · 배수구 막힘</h3><p>욕실·베란다·세탁실 바닥에 물이 고이거나 역류할 때 배수구와 연결 배관을 확인합니다.</p></article>
-    <article class="service-row reveal"><span class="service-no">02</span><h3>변기 막힘 · 역류</h3><p>휴지, 물티슈, 이물질로 인한 막힘과 역류 문제를 처리합니다.</p></article>
-    <article class="service-row reveal"><span class="service-no">03</span><h3>싱크대 배관 막힘</h3><p>기름때와 음식물 찌꺼기로 막힌 주방 배관을 깔끔하게 정리합니다.</p></article>
-    <article class="service-row reveal"><span class="service-no">04</span><h3>배관 막힘 · 내시경 진단</h3><p>여러 배수구가 동시에 막히거나 한 곳에서 물을 쓸 때 다른 곳이 역류하면 연결 배관의 상태를 확인합니다.</p></article>
-    <article class="service-row reveal"><span class="service-no">05</span><h3>고압세척</h3><p>배관 안쪽에 쌓인 슬러지와 기름때를 강한 수압으로 세척합니다.</p></article>
-    <article class="service-row reveal"><span class="service-no">06</span><h3>오수관 청소</h3><p>악취와 역류 원인이 되는 오수관 막힘을 전문 장비로 정리합니다.</p></article>
-    <article class="service-row reveal"><span class="service-no">07</span><h3>우수관 청소</h3><p>빗물 배수 불량과 우수관 막힘 문제를 구조에 맞게 해결합니다.</p></article>
-    <article class="service-row reveal"><span class="service-no">08</span><h3>상가 배관 관리</h3><p>음식점, 카페, 매장 배관 막힘을 빠르게 처리하고 재발을 줄입니다.</p></article>
-  </div>
-
-  <div class="service-note reveal">
-    <div><strong>24시간 전화 상담 · 010-2062-2814</strong><span>전국 출장 문의를 받습니다. 방문 가능 여부와 일정은 지역 확인 후 안내합니다.</span></div>
-    <a href="tel:01020622814">상담 전화하기</a>
+  <div class="dispatch-catalog">
+    <h3>막힘 증상별 서비스</h3>
+    <div class="dispatch-items">
+      <article><h4>하수구 · 배수구 막힘</h4><p>욕실·베란다·세탁실 바닥에 물이 고이거나 역류할 때 배수구와 연결 배관을 확인합니다.</p></article>
+      <article><h4>변기 막힘 · 역류</h4><p>휴지, 물티슈, 이물질로 인한 막힘과 역류 문제를 처리합니다.</p></article>
+      <article><h4>싱크대 배관 막힘</h4><p>기름때와 음식물 찌꺼기로 막힌 주방 배관을 깔끔하게 정리합니다.</p></article>
+      <article><h4>배관 막힘 · 내시경 진단</h4><p>여러 배수구가 동시에 막히거나 한 곳에서 물을 쓸 때 다른 곳이 역류하면 연결 배관의 상태를 확인합니다.</p></article>
+      <article><h4>고압세척</h4><p>배관 안쪽에 쌓인 슬러지와 기름때를 강한 수압으로 세척합니다.</p></article>
+      <article><h4>오수관 청소</h4><p>악취와 역류 원인이 되는 오수관 막힘을 전문 장비로 정리합니다.</p></article>
+      <article><h4>우수관 청소</h4><p>빗물 배수 불량과 우수관 막힘 문제를 구조에 맞게 해결합니다.</p></article>
+      <article><h4>상가 배관 관리</h4><p>음식점, 카페, 매장 배관 막힘을 빠르게 처리하고 재발을 줄입니다.</p></article>
+    </div>
   </div>
 </div>
 </section>
