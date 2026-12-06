@@ -9,9 +9,11 @@
   display: grid;
   grid-template-columns: 1fr 1.05fr;
   overflow: hidden;
-  border: 1px solid #c9d9d5;
+  border: 1px solid #243c51;
   border-radius: 26px;
-  background: #fff;
+  background: linear-gradient(115deg, #132e43, #10283c 65%, #132d42);
+  box-shadow: 0 18px 50px -30px #102d49;
+  color: #f8f8f4;
 }
 .dispatch-intro {
   display: flex;
@@ -21,24 +23,46 @@
   padding: clamp(26px, 4.5vw, 68px);
   gap: 21px;
 }
-.dispatch-hours { display: flex; align-items: center; gap: 9px; color: #386458; font-weight: 750; font-size: 16px; }
-.dispatch-hours::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: #2c755d; }
+.dispatch-hours { display: flex; align-items: center; gap: 9px; color: #f6d39b; font-weight: 750; font-size: 16px; }
+.dispatch-hours::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: #efbc75; }
 .dispatch h2, .dispatch h3, .dispatch h4, .dispatch p, .dispatch figure { margin: 0; }
 .dispatch h2 { font-size: clamp(38px, 4.6vw, 68px); letter-spacing: -.065em; line-height: 1.12; }
 .dispatch-intro p, .dispatch-catalog p { color: #415767; font-size: clamp(17px, 1.25vw, 20px); line-height: 1.68; }
 .dispatch-phone {
   display: inline-flex; align-items: center; gap: 10px; margin-top: 6px;
-  padding: 14px 19px; border-radius: 11px; background: #173e42; color: white;
+  padding: 14px 19px; border-radius: 11px; background: #f1c994; color: #152b3b;
   font-size: clamp(18px, 1.8vw, 24px); font-weight: 750; letter-spacing: -.025em;
 }
-.dispatch-phone:hover { background: #245853; }
+.dispatch-phone:hover { background: #ffe2ae; }
 .dispatch-phone svg { width: 21px; height: 21px; }
-.dispatch-map { display: grid; grid-template-rows: 1fr auto; background-color: #e5f0ed; border-left: 1px solid #c9d9d5; }
-.dispatch-map svg { display: block; width: 100%; height: clamp(350px, 34vw, 465px); }
-.dispatch-map figcaption { padding: 9px 16px; border-top: 1px solid #c4d8d2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; font-size: 14px; font-weight: 650; color: #36554d; }
-.dispatch-map figcaption span { display: inline-flex; align-items:center; gap: 7px; }
-.dispatch-map figcaption span::before { content: ''; width: 20px; height: 3px; background: #b95320; }
-.dispatch-map button { min-height: 44px; padding: 4px 10px; font: inherit; color: #274c42; background: #fcfefb; border: 1px solid #a3bfb4; border-radius: 7px; cursor: pointer; }
+.dispatch-intro p { color: #d6e2e9; }
+.dispatch-map {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  background: radial-gradient(ellipse at 54% 44%, #25465b, #152e43 60%, #102638 100%);
+  border-left: 1px solid #42596b;
+}
+.dispatch-atlas {
+  display: block; width: 100%; height: auto;
+  max-height: 525px; margin: 6px auto 0;
+  font-family: inherit;
+}
+.atlas-leaders path { fill: none; stroke: #9db3bd; stroke-width: .9; }
+.atlas-leaders circle { fill: #f8d7a2; stroke: #2c4b59; stroke-width: .8; }
+.atlas-names { font-size: 17px; font-weight: 700; letter-spacing: -.045em; fill: #fafaf4; }
+.dispatch-map figcaption {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 8px clamp(14px, 2vw, 28px); border-top: 1px solid #425868;
+  color: #e0e8e9; font-size: 14px; font-weight: 600;
+}
+.dispatch-map figcaption span { display: inline-flex; align-items: center; gap: 8px; }
+.dispatch-map figcaption span::before { content: ''; width: 20px; height: 2px; background: #efbd77; }
+.dispatch-map button {
+  min-height: 44px; padding: 4px 11px; border: 1px solid #6c8190; border-radius: 8px;
+  font: inherit; color: #f5f8f9; background: #213d51; cursor: pointer;
+}
+.dispatch-map button:hover { background: #304e61; }
 .dispatch :focus-visible { outline: 3px solid #ac4816; outline-offset: 3px; }
 .dispatch-catalog { margin-top: clamp(36px, 5vw, 66px); }
 .dispatch-catalog h3 { font-size: clamp(27px, 2.5vw, 38px); letter-spacing: -.045em; padding-bottom: 16px; border-bottom: 2px solid #173e42; }
@@ -48,7 +72,7 @@
 @media (max-width: 720px) {
   .dispatch-cover, .dispatch-items { grid-template-columns: 1fr; }
   .dispatch-intro { gap: 14px; }
-  .dispatch-map { border-left: 0; border-top: 1px solid #c9d9d5; }
-  .dispatch-map svg { height: auto; aspect-ratio: 400 / 392; max-height: 410px; }
+  .dispatch-map { border-left: 0; border-top: 1px solid #42596b; }
+  .dispatch-atlas { max-height: 490px; }
   .dispatch-items article { padding: 17px 0; }
 }
