@@ -48,6 +48,10 @@
   max-height: 525px; margin: 6px auto 0;
   font-family: inherit;
 }
+.atlas-orientation circle { fill: #f8faf2; stroke: #b7c9bf; stroke-width: .8; }
+.atlas-orientation text { fill: #425f56; text-anchor: middle; font: 700 9px system-ui, sans-serif; }
+.atlas-seas { fill: #59716c; text-anchor: middle; font-size: 13px; font-weight: 550; letter-spacing: .16em; }
+.atlas-waypoints circle { fill: #fff9e9; stroke: #a44922; stroke-width: 1.4; }
 .atlas-label path { fill: none; stroke: #5d7c70; stroke-width: 1.1; }
 .atlas-label circle { fill: #2d594f; stroke: #fafaf3; stroke-width: 1; }
 .atlas-label rect { fill: #fffef7; stroke: #b4c8bc; stroke-width: 1; }
