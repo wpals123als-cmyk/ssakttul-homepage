@@ -1968,7 +1968,9 @@ body{
 }</script>
 <link rel="me" href="https://blog.naver.com/openpipe">
 <link rel="me" href="https://map.naver.com/p/entry/place/2089485339">
-<link rel="preload" as="image" media="(max-width:980px)" href="/hero-mobile-photo-retouched.webp" fetchpriority="high"><link rel="preload" as="image" media="(width > 980px)" href="/hero-pc-restored.webp" fetchpriority="high"><style>html:has(#cost:target,#camera:target,#symptom:target){scroll-behavior:auto!important}</style></head>
+<link rel="preload" as="image" media="(max-width:980px)" href="/hero-mobile-photo-retouched.webp" fetchpriority="high"><link rel="preload" as="image" media="(width > 980px)" href="/hero-pc-restored.webp" fetchpriority="high"><style>html:has(#cost:target,#camera:target,#symptom:target){scroll-behavior:auto!important}</style><script defer src="/assets/ads-config.js"></script>
+<script defer src="/assets/ads-conversions.js"></script>
+</head>
 <body>
 <main class="wrap">
 <section aria-label="싹뚫배관 첫 화면" class="hero">
@@ -2161,6 +2163,7 @@ body{
         form.reset();
         complete.hidden = false;
         complete.focus();
+        try { window.PipeOpenAds?.consultSaved(result.id); } catch { /* 광고 오류와 접수 결과 분리 */ }
         return;
       }
 
@@ -2312,7 +2315,7 @@ body{
       <article><h4>변기 막힘 · 역류</h4><p>휴지, 물티슈, 이물질로 인한 막힘과 역류 문제를 처리합니다.</p></article>
       <article><h4>싱크대 배관 막힘</h4><p>기름때와 음식물 찌꺼기로 막힌 주방 배관을 깔끔하게 정리합니다.</p></article>
       <article><h4>배관 막힘 · 내시경 진단</h4><p>여러 배수구가 동시에 막히거나 한 곳에서 물을 쓸 때 다른 곳이 역류하면 연결 배관의 상태를 확인합니다.</p></article>
-      <article><h4>고압세척</h4><p>배관 안쪽에 쌓인 슬러지와 기름때를 강한 수압으로 세척합니다.</p></article>
+      <article><h4><a href="/high-pressure-cleaning/" style="color:inherit;text-decoration:none" aria-label="배관 고압세척 방법과 비용 안내">고압세척</a></h4><p>배관 안쪽에 쌓인 슬러지와 기름때를 강한 수압으로 세척합니다.</p></article>
       <article><h4>오수관 청소</h4><p>악취와 역류 원인이 되는 오수관 막힘을 전문 장비로 정리합니다.</p></article>
       <article><h4>우수관 청소</h4><p>빗물 배수 불량과 우수관 막힘 문제를 구조에 맞게 해결합니다.</p></article>
       <article><h4>상가 배관 관리</h4><p>음식점, 카페, 매장 배관 막힘을 빠르게 처리하고 재발을 줄입니다.</p></article>
@@ -2394,7 +2397,7 @@ body{
 </section>
 
 
-<details id="estimate" style="max-width:1180px;margin:22px auto;padding:18px 5%;border:1px solid #dce6ee;border-radius:16px;background:#f7fafc;color:#122d47;box-sizing:border-box;line-height:1.75;word-break:keep-all"><summary style="cursor:pointer;font-weight:750;font-size:17px">배관 내시경과 고압세척은 언제 필요할까요?</summary><div id="cost" style="scroll-margin-top:95px;font-size:16px;margin:12px 0">배관 내시경은 물길이 잠시 뚫렸다 다시 막힐 때 이물이 남은 위치나 관의 손상을 살펴보는 검사입니다. 고압세척은 관 벽에 기름이나 찌꺼기가 넓게 붙었을 때 물의 압력으로 제거하는 작업입니다. 관이 깨졌거나 이음부가 약하면 세척 전 보수 여부부터 확인해야 합니다. 촬영과 세척 비용은 각각 확인하세요. 견적을 문의할 때는 직전 작업 날짜와 다시 막히기까지 걸린 시간을 함께 알려 주세요.</div><div aria-label="관련 안내"><a href="/areas/" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">싹뚫배관 지역별 서비스</a><a href="/nationwide/" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">전국 배관 막힘 출장</a><a href="/jeonju/" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">전주 배관 시공 사례</a><a href="https://blog.naver.com/openpipe/224462088431" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">김제 요촌동 내시경 사례</a><a href="https://map.naver.com/p/entry/place/2089485339" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">전주 인후동 본사 플레이스</a></div><div id="related21"><div style="margin-top:10px;font-size:15px"><strong style="margin-right:12px">전주 증상별 상담</strong><a style="display:inline-block;margin-right:14px;padding:6px 0;color:#125783;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.6" href="/jeonju-drain/#cost">하수구 뚫는 비용</a><a style="display:inline-block;margin-right:14px;padding:6px 0;color:#125783;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.6" href="/jeonju-toilet/#symptom">변기 막힘 업체에 문의할 때</a><a style="display:inline-block;margin-right:14px;padding:6px 0;color:#125783;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.6" href="/jeonju-sink/#symptom">싱크대 역류</a><a style="display:inline-block;margin-right:14px;padding:6px 0;color:#125783;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.6" href="/jeonju-pipe/#camera">배관 내시경</a></div></div></details><section class="final-cta" id="contact" aria-label="싹뚫배관 상담 문의">
+<details id="estimate" style="max-width:1180px;margin:22px auto;padding:18px 5%;border:1px solid #dce6ee;border-radius:16px;background:#f7fafc;color:#122d47;box-sizing:border-box;line-height:1.75;word-break:keep-all"><summary style="cursor:pointer;font-weight:750;font-size:17px">배관 내시경과 고압세척은 언제 필요할까요?</summary><div id="cost" style="scroll-margin-top:95px;font-size:16px;margin:12px 0">배관 내시경은 물길이 잠시 뚫렸다 다시 막힐 때 이물이 남은 위치나 관의 손상을 살펴보는 검사입니다. 고압세척은 관 벽에 기름이나 찌꺼기가 넓게 붙었을 때 물의 압력으로 제거하는 작업입니다. 관이 깨졌거나 이음부가 약하면 세척 전 보수 여부부터 확인해야 합니다. 촬영과 세척 비용은 각각 확인하세요. 견적을 문의할 때는 직전 작업 날짜와 다시 막히기까지 걸린 시간을 함께 알려 주세요.</div><div aria-label="관련 안내"><a href="/high-pressure-cleaning/" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">배관 고압세척 비용 안내</a><a href="/areas/" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">싹뚫배관 지역별 서비스</a><a href="/nationwide/" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">전국 배관 막힘 출장</a><a href="/jeonju/" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">전주 배관 시공 사례</a><a href="https://blog.naver.com/openpipe/224462088431" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">김제 요촌동 내시경 사례</a><a href="https://map.naver.com/p/entry/place/2089485339" style="display:inline-block;color:#145781;text-decoration:underline;text-underline-offset:3px;padding:5px 0;margin-right:18px;font-size:15px;line-height:1.6">전주 인후동 본사 플레이스</a></div><div id="related21"><div style="margin-top:10px;font-size:15px"><strong style="margin-right:12px">전주 증상별 상담</strong><a style="display:inline-block;margin-right:14px;padding:6px 0;color:#125783;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.6" href="/jeonju-drain/#cost">하수구 뚫는 비용</a><a style="display:inline-block;margin-right:14px;padding:6px 0;color:#125783;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.6" href="/jeonju-toilet/#symptom">변기 막힘 업체에 문의할 때</a><a style="display:inline-block;margin-right:14px;padding:6px 0;color:#125783;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.6" href="/jeonju-sink/#symptom">싱크대 역류</a><a style="display:inline-block;margin-right:14px;padding:6px 0;color:#125783;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.6" href="/jeonju-pipe/#camera">배관 내시경</a></div></div></details><section class="final-cta" id="contact" aria-label="싹뚫배관 상담 문의">
   <div class="final-cta-inner reveal">
     <div class="final-kicker">CONTACT</div>
     <h2 class="final-title">오늘도<br/>보이지 않는 곳까지<br/>책임지겠습니다.</h2>
@@ -2545,5 +2548,25 @@ body{
   #nationwide-consult .consult-form-title { font-size:16px; }
 }
 </style>
-</body>
+<script>
+(()=>{
+  function restoreChoice(){
+    let v;
+    try {
+      const raw=sessionStorage.getItem('pipeopen.consult.v1');
+      if(!raw)return;
+      sessionStorage.removeItem('pipeopen.consult.v1');
+      v=JSON.parse(raw);
+    } catch {return}
+    if(location.hash!=='#nationwide-consult'||!v||!Number.isFinite(v.at)||Math.abs(Date.now()-v.at)>60000)return;
+    for(const id of ['c-region','c-service']){
+      const field=document.getElementById(id);
+      if(field&&!field.value&&v[id]&&Array.from(field.options).some(o=>o.value===v[id])) {
+        field.value=v[id];field.dispatchEvent(new Event('change',{bubbles:true}));
+      }
+    }
+  }
+  window.addEventListener('pageshow',restoreChoice);
+})();
+</script></body>
 </html>
