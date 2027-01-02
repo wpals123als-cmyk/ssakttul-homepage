@@ -568,6 +568,27 @@ body{
   .hero-note{font-size:12px;padding-top:6px}
 }
 </style>
+<style>
+.drain-guide .guide-figure{box-sizing:border-box;display:grid;align-items:center;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:clamp(18px,3.5vw,48px);padding:clamp(16px,2vw,32px);margin:28px 0 36px;background:#fff;border:1px solid #dae5ee;border-radius:16px}
+.drain-guide .guide-figure svg,.drain-guide .guide-figure img{display:block;width:100%;height:auto;max-width:100%;border-radius:10px}
+.drain-guide .guide-figure img{max-height:480px;object-fit:contain;background:#f3f7fa}
+.drain-guide .guide-figure figcaption{font:inherit;font-size:clamp(16px,1.35vw,19px);line-height:1.75;letter-spacing:-.018em;color:#243f58;padding:0 8px}
+.drain-guide .guide-figure figcaption b{display:block;font-size:14px;line-height:1.55;margin:0 0 8px;color:#126260;letter-spacing:-.014em}
+.drain-guide .guide-block{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:baseline;gap:clamp(12px,2.3vw,40px);padding:26px 0;border-top:1px solid #cbd8e2}
+.drain-guide .guide-block p{margin:0;font-size:clamp(16px,1.27vw,18px);color:#344c62;line-height:1.8;letter-spacing:-.016em}
+.drain-guide .guide-block.guide-caution{border:0;border-left:4px solid #e76d00;background:#fff8ef;padding:22px 24px;margin:0 0 20px}
+.drain-guide .guide-block.guide-caution h3{color:#893c03}
+.drain-guide .guide-consult{display:inline-flex;align-items:center;min-height:48px;padding:12px 19px;background:#13395f;border-radius:8px;color:#fff;font-size:17px;line-height:1.45;font-weight:700;text-decoration:none}
+.drain-guide a.guide-consult:hover,.drain-guide a.guide-consult:focus-visible{background:#075b72;text-decoration:underline;text-underline-offset:4px}
+.drain-guide .guide-block:first-of-type{border-top:2px solid #193c5c;margin-top:28px}
+@media(max-width:780px){
+.drain-guide .guide-figure{grid-template-columns:minmax(0,1fr);padding:8px;gap:13px;margin:20px -6px 26px}
+.drain-guide .guide-figure figcaption{font-size:15px;padding:0 9px 10px}
+.drain-guide .guide-block{grid-template-columns:minmax(0,1fr);gap:8px;padding:21px 0}
+.drain-guide .guide-block.guide-caution{padding:18px 16px}
+.drain-guide .guide-figure img{max-height:410px}
+}
+</style>
 </head>
 <body>
 <main class="wrap">
@@ -614,6 +635,59 @@ body{
     <p class="guide-label">만성동 배관 막힘 · 증상별 안내</p>
     <h2 id="drain-title">두 욕실에서 어디까지 물이 안 빠지나요?</h2>
     <p class="guide-start">안방과 거실 욕실을 나눠 변기, 세면대, 바닥 배수구 중 평소처럼 물이 빠진 곳과 물이 고인 곳을 적어 보세요. 처음 이상을 느낀 시간도 욕실별로 적으면 두 곳의 변화가 겹쳤는지 알 수 있습니다.</p>
+<figure class="guide-figure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-label="안방 욕실의 변기 수위가 오르고 거실 욕실의 세면대에 물이 고였지만 두 배수관이 각각 다른 방향으로 이어진 경우" preserveAspectRatio="xMidYMid meet">
+
+<rect x="0" y="0" width="720" height="518" rx="24" fill="#edf7fc" stroke="none" stroke-width="5"/>
+<rect x="0" y="432" width="720" height="88" rx="18" fill="#0b2547" stroke="none" stroke-width="5"/>
+<rect x="0" y="432" width="720" height="42" rx="0" fill="#0b2547" stroke="none" stroke-width="5"/>
+<text x="360" y="488" fill="#ffffff" font-size="33" font-weight="700" text-anchor="middle" font-family="sans-serif">두 욕실의 배관이 다를 수도 있어요</text>
+<path d="M360 23V354" fill="none" stroke="#b5d5e5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="270" width="680" height="25" rx="5" fill="#c5dfea" stroke="none" stroke-width="5"/>
+<path d="M21 270H699" fill="none" stroke="#0b2547" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="182" y="57" fill="#0b2547" font-size="34" font-weight="700" text-anchor="middle" font-family="sans-serif">안방 욕실</text>
+<text x="538" y="57" fill="#0b2547" font-size="34" font-weight="700" text-anchor="middle" font-family="sans-serif">거실 욕실</text>
+<path d="M180 270V320Q180 342 158 342H50" fill="none" stroke="#0b2547" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M180 270V320Q180 342 158 342H50" fill="none" stroke="#ffffff" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M180 270V320Q180 342 158 342H50" fill="none" stroke="#a6e8ed" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M540 270V320Q540 342 562 342H670" fill="none" stroke="#0b2547" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M540 270V320Q540 342 562 342H670" fill="none" stroke="#ffffff" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M540 270V320Q540 342 562 342H670" fill="none" stroke="#a6e8ed" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M180 270V320Q180 342 158 342H50M540 270V320Q540 342 562 342H670" fill="none" stroke="#007f91" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(59 342) rotate(180)" fill="#007f91" d="M-12 -12L10 0L-12 12Z"/>
+<path transform="translate(661 342) rotate(0)" fill="#007f91" d="M-12 -12L10 0L-12 12Z"/>
+<g transform="translate(180 270) scale(1.13)">
+<path d="M-44 -70H8L26 0H-53L-44 -38Z" fill="#ffffff" stroke="#0b2547" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-47 -31H8L16 -10H-50Z" fill="#c5dfea" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-72" y="-141" width="55" height="76" rx="9" fill="#ffffff" stroke="#0b2547" stroke-width="5"/>
+<rect x="-77" y="-148" width="65" height="14" rx="6" fill="#c5dfea" stroke="#0b2547" stroke-width="4"/>
+<path d="M-56 -119h14" fill="none" stroke="#0b2547" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-70 -81H80Q75 -28 23 -26H-8Q-47 -26 -70 -81Z" fill="#ffffff" stroke="#0b2547" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-42 -61H60Q50 -38 12 -38Q-21 -38 -42 -61Z" fill="#a6e8ed" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-53" y="-92" width="135" height="13" rx="6" fill="#ffffff" stroke="#0b2547" stroke-width="5"/>
+<g transform="translate(28 -69) scale(1.32)">
+<path d="M-26 0q6 -7 13 0t13 0t13 0t13 0" fill="none" stroke="#007f91" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(44 -110) scale(0.82)">
+<path d="M0 0V-47M-13 -35L0 -49L13 -35" fill="none" stroke="#ec7629" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+<g transform="translate(540 270) scale(1.06)">
+<path d="M0 0V-38Q0 -50 15 -50H26Q40 -50 40 -64V-82" fill="none" stroke="#0b2547" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0V-38Q0 -50 15 -50H26Q40 -50 40 -64V-82" fill="none" stroke="#a6e8ed" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-82 -116H88Q80 -76 46 -76H-39Q-74 -76 -82 -116Z" fill="#ffffff" stroke="#0b2547" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-65 -103H72Q62 -87 39 -87H-37Q-55 -87 -65 -103Z" fill="#a6e8ed" stroke="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-88" y="-125" width="182" height="12" rx="5" fill="#ffffff" stroke="#0b2547" stroke-width="5"/>
+<path d="M-61 -127V-151Q-61 -169 -42 -169H-19Q-8 -169 -8 -153" fill="none" stroke="#0b2547" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-63 -144H-78" fill="none" stroke="#0b2547" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(566 138) scale(1.22)">
+<path d="M-26 0q6 -7 13 0t13 0t13 0t13 0" fill="none" stroke="#007f91" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="179" y="401" fill="#b9460c" font-size="33" font-weight="700" text-anchor="middle" font-family="sans-serif">변기 수위</text>
+<text x="539" y="401" fill="#b9460c" font-size="33" font-weight="700" text-anchor="middle" font-family="sans-serif">세면대 물 빠짐</text>
+</svg>
+<figcaption><b>두 욕실의 배수 경로</b>같은 날 물이 더디게 빠졌더라도 두 욕실의 배관이 연결됐다고 단정하기 어렵습니다. 어느 기구의 배수가 먼저 느려졌는지 알려주세요.</figcaption></figure>
     <ol class="guide-steps">
       <li><span aria-hidden="true">01</span><h3>두 욕실의 바닥에 함께 물이 고인다면</h3><p>같은 시간에 느려졌는지, 한쪽을 쓸 때 다른 쪽 바닥에서 물이 올라왔는지 구분해 주세요. 서로 영향을 주면 두 욕실의 물이 합쳐지는 구간까지 점검할 수 있습니다.</p></li>
       <li><span aria-hidden="true">02</span><h3>한쪽은 변기만, 다른 쪽은 세면대만 느리다면</h3><p>다른 기구는 정상인지가 단서입니다. 각 기구에서 가까운 배수관에 문제가 따로 생겼을 수 있습니다. 두 욕실이 벽을 사이에 두고 있어도 같은 관을 쓰는지는 배관 경로를 확인해야 알 수 있습니다.</p></li>
